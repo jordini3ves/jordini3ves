@@ -60,9 +60,9 @@
 
 ## Technologies & interests
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,linux,github&theme=dark" width="100%" alt="Technology icons: HTML, CSS, JavaScript, Linux and GitHub" />
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,linux,github&theme=dark" alt="Technology icons" />
+</p>
 
 - Cybersecurity fundamentals
 - Ethical hacking concepts and defensive security
