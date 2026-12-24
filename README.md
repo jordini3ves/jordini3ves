@@ -65,7 +65,6 @@
 - Cybersecurity fundamentals
 - Ethical hacking concepts and defensive security
 - Networking and computer hardware
-- Programming and web development
 
 ## Currently learning
 
