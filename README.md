@@ -40,23 +40,17 @@
     <td align="center" width="33%">
       <img src="https://flagcdn.com/w80/es.png" width="48" alt="Spanish flag" />
       <br /><br />
-      <strong>CASTELLANO</strong>
-      <br />
-      <sub>Spanish</sub>
+      <strong>SPANISH</strong>
     </td>
     <td align="center" width="33%">
       <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Catalonia.svg" width="48" alt="Catalonia flag" />
       <br /><br />
-      <strong>CATALÀ</strong>
-      <br />
-      <sub>Catalan</sub>
+      <strong>CATALAN</strong>
     </td>
     <td align="center" width="33%">
       <img src="https://flagcdn.com/w80/gb.png" width="48" alt="United Kingdom flag" />
       <br /><br />
       <strong>ENGLISH</strong>
-      <br />
-      <sub>English</sub>
     </td>
   </tr>
 </table>
