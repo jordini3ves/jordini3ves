@@ -34,22 +34,21 @@
 
 <div align="center">
 
-<table width="100%" style="table-layout: fixed;">
+<table>
   <tr>
-    <td align="center" width="33%">
-      <img src="https://flagcdn.com/w80/es.png" width="48" height="32" style="object-fit: contain;" alt="Spanish flag" />
-      <br /><br />
-      <strong>SPANISH</strong>
+    <th align="center" width="33%">SPANISH</th>
+    <th align="center" width="33%">CATALAN</th>
+    <th align="center" width="33%">ENGLISH</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://flagcdn.com/w80/es.png" height="28" alt="Spanish flag" />
     </td>
-    <td align="center" width="33%">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Catalonia.svg" width="48" height="32" style="object-fit: contain;" alt="Catalonia flag" />
-      <br /><br />
-      <strong>CATALAN</strong>
+    <td align="center">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Catalonia.svg" height="28" alt="Catalonia flag" />
     </td>
-    <td align="center" width="33%">
-      <img src="https://flagcdn.com/w80/gb.png" width="48" height="32" style="object-fit: contain;" alt="United Kingdom flag" />
-      <br /><br />
-      <strong>ENGLISH</strong>
+    <td align="center">
+      <img src="https://flagcdn.com/w80/gb.png" height="28" alt="United Kingdom flag" />
     </td>
   </tr>
 </table>
