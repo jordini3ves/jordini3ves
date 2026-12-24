@@ -31,6 +31,12 @@
 - 📚 Always learning and building new skills.
 - 🎯 My goal is to keep improving through practical projects.
 
+## 🌍 Languages
+
+- 🇪🇸 Spanish (Castellano)
+- 🏴 Catalan (Català)
+- 🇬🇧 English (English)
+
 ## 🛠️ Technologies & interests
 
 <p>
