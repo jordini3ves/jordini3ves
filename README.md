@@ -35,20 +35,20 @@
 
 <div align="center">
 
-<table>
+<table width="100%" style="table-layout: fixed;">
   <tr>
     <td align="center" width="33%">
-      <img src="https://flagcdn.com/w80/es.png" width="48" alt="Spanish flag" />
+      <img src="https://flagcdn.com/w80/es.png" width="48" height="32" style="object-fit: contain;" alt="Spanish flag" />
       <br /><br />
       <strong>SPANISH</strong>
     </td>
     <td align="center" width="33%">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Catalonia.svg" width="48" alt="Catalonia flag" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Catalonia.svg" width="48" height="32" style="object-fit: contain;" alt="Catalonia flag" />
       <br /><br />
       <strong>CATALAN</strong>
     </td>
     <td align="center" width="33%">
-      <img src="https://flagcdn.com/w80/gb.png" width="48" alt="United Kingdom flag" />
+      <img src="https://flagcdn.com/w80/gb.png" width="48" height="32" style="object-fit: contain;" alt="United Kingdom flag" />
       <br /><br />
       <strong>ENGLISH</strong>
     </td>
