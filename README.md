@@ -33,9 +33,35 @@
 
 ## 🌍 Languages
 
-- 🇪🇸 Spanish (Castellano)
-- 🏴 Catalan (Català)
-- 🇬🇧 English (English)
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://flagcdn.com/w80/es.png" width="48" alt="Spanish flag" />
+      <br /><br />
+      <strong>CASTELLANO</strong>
+      <br />
+      <sub>Spanish</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://flagcdn.com/w80/ad.png" width="48" alt="Catalan flag (Andorra)" />
+      <br /><br />
+      <strong>CATALÀ</strong>
+      <br />
+      <sub>Catalan</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://flagcdn.com/w80/gb.png" width="48" alt="United Kingdom flag" />
+      <br /><br />
+      <strong>ENGLISH</strong>
+      <br />
+      <sub>English</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 ## 🛠️ Technologies & interests
 
