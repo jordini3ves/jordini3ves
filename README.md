@@ -5,7 +5,7 @@
 
 <div align="center">
 
-# Hey, I'm Jordi 👋
+# Hey, I'm Jordi
 
 ### Cybersecurity • Development • Technology
 
@@ -24,11 +24,11 @@
 
 ## About me
 
-- 👋 Hi, I'm **Jordi**.
-- 🔐 Interested in cybersecurity and ethical hacking.
-- 💻 Exploring programming, computer systems and technology.
-- 📚 Always learning and building new skills.
-- 🎯 My goal is to keep improving through practical projects.
+- Hi, I'm **Jordi**.
+- Interested in cybersecurity and ethical hacking.
+- Exploring programming, computer systems and technology.
+- Always learning and building new skills.
+- My goal is to keep improving through practical projects.
 
 ## Languages
 
@@ -69,11 +69,11 @@
 
 ## Currently learning
 
-- 🔐 Cybersecurity and digital security fundamentals
-- 🐧 Linux and command-line skills
-- 🌐 Computer networks and networking concepts
-- 💻 Programming and web development
-- 🛡️ Ethical hacking and defensive security
+- Cybersecurity and digital security fundamentals
+- Linux and command-line skills
+- Computer networks and networking concepts
+- Programming and web development
+- Ethical hacking and defensive security
 
 ## Projects
 
@@ -96,6 +96,6 @@ You can reach me here on GitHub:
 
 ### Keep learning. Keep building. Keep exploring.
 
-<sub>Thanks for visiting my profile! ⭐</sub>
+<sub>Thanks for visiting my profile!</sub>
 
 </div>
