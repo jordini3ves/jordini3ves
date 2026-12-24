@@ -34,22 +34,22 @@
 
 <div align="center">
 
-<table width="100%" style="width:100%; table-layout:fixed; border-collapse:collapse;">
+<table width="100%" style="table-layout: fixed;">
   <tr>
-    <td align="center" width="33%" style="padding:4px 2px;">
-      <img src="https://flagcdn.com/w40/es.png" width="28" height="19" alt="Spanish flag" />
-      <br />
-      <sub><strong>SPANISH</strong></sub>
+    <td align="center" width="33%">
+      <img src="https://flagcdn.com/w80/es.png" width="48" height="32" alt="Spanish flag" />
+      <br /><br />
+      <strong>SPANISH</strong>
     </td>
-    <td align="center" width="34%" style="padding:4px 2px;">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Catalonia.svg" width="28" height="19" alt="Catalonia flag" />
-      <br />
-      <sub><strong>CATALAN</strong></sub>
+    <td align="center" width="33%">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Catalonia.svg" width="48" height="32" alt="Catalonia flag" />
+      <br /><br />
+      <strong>CATALAN</strong>
     </td>
-    <td align="center" width="33%" style="padding:4px 2px;">
-      <img src="https://flagcdn.com/w40/gb.png" width="28" height="19" alt="United Kingdom flag" />
-      <br />
-      <sub><strong>ENGLISH</strong></sub>
+    <td align="center" width="33%">
+      <img src="https://flagcdn.com/w80/gb.png" width="48" height="32" alt="United Kingdom flag" />
+      <br /><br />
+      <strong>ENGLISH</strong>
     </td>
   </tr>
 </table>
