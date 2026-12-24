@@ -67,19 +67,6 @@ I'm working on building my skills and creating projects. Check my repositories f
 - [Project name](https://github.com/jordini3ves/repository) — Short description.
 -->
 
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jordini3ves&show_icons=true&theme=tokyonight&hide_border=true" alt="Jordi's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jordini3ves&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-
-<br />
-
-<img src="https://streak-stats.demolab.com?user=jordini3ves&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
-
 ## 📫 Contact
 
 You can reach me here on GitHub:
