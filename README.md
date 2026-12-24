@@ -45,7 +45,7 @@
       <sub>Spanish</sub>
     </td>
     <td align="center" width="33%">
-      <img src="https://flagcdn.com/w80/ad.png" width="48" alt="Catalan flag (Andorra)" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Catalonia.svg" width="48" alt="Catalonia flag" />
       <br /><br />
       <strong>CATALÀ</strong>
       <br />
