@@ -1,6 +1,6 @@
 <!--
   GitHub profile README
-  Replace any placeholder text with your own details.
+  Layout tuned to remain readable on mobile and desktop.
 -->
 
 <div align="center">
@@ -10,7 +10,7 @@
 ### Cybersecurity • Development • Technology
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=600&lines=Cybersecurity+enthusiast;Learning+ethical+hacking;Exploring+code+and+technology" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=520&lines=Cybersecurity+enthusiast;Learning+ethical+hacking;Exploring+code+and+technology" width="100%" alt="Typing introduction" />
 </p>
 
 <p>
@@ -34,33 +34,26 @@
 
 <div align="center">
 
-<table width="100%" style="table-layout: fixed;">
-  <tr>
-    <td align="center" width="33%">
-      <img src="https://flagcdn.com/w80/es.png" width="48" height="32" style="object-fit: contain;" alt="Spanish flag" />
-      <br /><br />
-      <strong>SPANISH</strong>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Catalonia.svg" width="48" height="32" style="object-fit: contain;" alt="Catalonia flag" />
-      <br /><br />
-      <strong>CATALAN</strong>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://flagcdn.com/w80/gb.png" width="48" height="32" style="object-fit: contain;" alt="United Kingdom flag" />
-      <br /><br />
-      <strong>ENGLISH</strong>
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://flagcdn.com/w40/es.png" width="32" height="21" alt="Spanish flag" />
+  <strong>SPANISH</strong>
+</p>
+<p>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Catalonia.svg" width="32" height="21" alt="Catalonia flag" />
+  <strong>CATALAN</strong>
+</p>
+<p>
+  <img src="https://flagcdn.com/w40/gb.png" width="32" height="21" alt="United Kingdom flag" />
+  <strong>ENGLISH</strong>
+</p>
 
 </div>
 
 ## Technologies & interests
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,linux,github&theme=dark" alt="Technology icons" />
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,linux,github&theme=dark" width="100%" alt="Technology icons: HTML, CSS, JavaScript, Linux and GitHub" />
+</div>
 
 - Cybersecurity fundamentals
 - Ethical hacking concepts and defensive security
