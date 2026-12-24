@@ -59,7 +59,7 @@
 ## Technologies & interests
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,linux,github,vscode&theme=dark" alt="Technology icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,linux,github&theme=dark" alt="Technology icons" />
 </p>
 
 - Cybersecurity fundamentals
