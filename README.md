@@ -22,7 +22,7 @@
 
 ---
 
-## 👨‍💻 About me
+## About me
 
 - 👋 Hi, I'm **Jordi**.
 - 🔐 Interested in cybersecurity and ethical hacking.
@@ -30,7 +30,7 @@
 - 📚 Always learning and building new skills.
 - 🎯 My goal is to keep improving through practical projects.
 
-## 🌍 Languages
+## Languages
 
 <div align="center">
 
@@ -56,7 +56,7 @@
 
 </div>
 
-## 🛠️ Technologies & interests
+## Technologies & interests
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,python,linux,github,vscode&theme=dark" alt="Technology icons" />
@@ -67,7 +67,7 @@
 - Networking and computer hardware
 - Programming and web development
 
-## 📚 Currently learning
+## Currently learning
 
 - 🔐 Cybersecurity and digital security fundamentals
 - 🐧 Linux and command-line skills
@@ -75,7 +75,7 @@
 - 💻 Programming and web development
 - 🛡️ Ethical hacking and defensive security
 
-## 🚀 Projects
+## Projects
 
 I'm working on building my skills and creating projects. Check my repositories for updates!
 
@@ -84,7 +84,7 @@ I'm working on building my skills and creating projects. Check my repositories f
 - [Project name](https://github.com/jordini3ves/repository) — Short description.
 -->
 
-## 📫 Contact
+## Contact
 
 You can reach me here on GitHub:
 
@@ -94,7 +94,7 @@ You can reach me here on GitHub:
 
 <div align="center">
 
-### ⚡ Keep learning. Keep building. Keep exploring.
+### Keep learning. Keep building. Keep exploring.
 
 <sub>Thanks for visiting my profile! ⭐</sub>
 
