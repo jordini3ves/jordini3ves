@@ -36,19 +36,20 @@
 
 <table>
   <tr>
-    <th align="center" width="33%">SPANISH</th>
-    <th align="center" width="33%">CATALAN</th>
-    <th align="center" width="33%">ENGLISH</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://flagcdn.com/w80/es.png" height="28" alt="Spanish flag" />
+    <td align="center" width="33%" cellpadding="12">
+      <img src="https://flagcdn.com/w160/es.png" width="72" alt="Spanish flag" />
+      <br />
+      <img src="https://img.shields.io/badge/SPANISH-1f2937?style=for-the-badge" alt="Spanish" />
     </td>
-    <td align="center">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Catalonia.svg" height="28" alt="Catalonia flag" />
+    <td align="center" width="33%" cellpadding="12">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Catalonia.svg" width="72" alt="Catalonia flag" />
+      <br />
+      <img src="https://img.shields.io/badge/CATALAN-1f2937?style=for-the-badge" alt="Catalan" />
     </td>
-    <td align="center">
-      <img src="https://flagcdn.com/w80/gb.png" height="28" alt="United Kingdom flag" />
+    <td align="center" width="33%" cellpadding="12">
+      <img src="https://flagcdn.com/w160/gb.png" width="72" alt="United Kingdom flag" />
+      <br />
+      <img src="https://img.shields.io/badge/ENGLISH-1f2937?style=for-the-badge" alt="English" />
     </td>
   </tr>
 </table>
