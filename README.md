@@ -48,15 +48,13 @@
 - Networking and computer hardware
 - Programming and web development
 
-## 🎓 Learning
+## 📚 Currently learning
 
-Topics and courses I'm learning about:
-
-- Computer Hardware Basics — Cisco
-- Introduction to Cybersecurity — Cisco
-- Ethical Hacker — Cisco
-- Network Technician Career Path — Cisco
-- Introduction to Modern AI — Cisco
+- 🔐 Cybersecurity and digital security fundamentals
+- 🐧 Linux and command-line skills
+- 🌐 Computer networks and networking concepts
+- 💻 Programming and web development
+- 🛡️ Ethical hacking and defensive security
 
 ## 🚀 Projects
 
