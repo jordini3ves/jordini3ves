@@ -11,10 +11,6 @@
   Cybersecurity • Development • Technology
 </h2>
 
-<h3>
-  &lt;/&gt; Developer
-</h3>
-
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=520&lines=Cybersecurity+enthusiast;Learning+ethical+hacking;Exploring+code+and+technology" width="100%" alt="Typing introduction" />
 </p>
