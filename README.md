@@ -16,7 +16,7 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Cybersecurity-00F7FF?style=for-the-badge&logo=kalilinux&logoColor=black" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/Cybersecurity-00F7FF.svg?style=for-the-badge&logo=kalilinux&logoColor=black" alt="Cybersecurity" />
   <img src="https://img.shields.io/badge/Always-Learning-7C3AED?style=for-the-badge" alt="Always learning" />
 </p>
 
